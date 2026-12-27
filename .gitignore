@@ -1,0 +1,28 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & local secrets
+.env
+.env.*
+
+# Vercel
+.vercel
+
+# NLTK local downloads
+nltk_data/
+
+# Presentation & documentation binaries (excluded from repo)
+*.pptx
+*.docx
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
